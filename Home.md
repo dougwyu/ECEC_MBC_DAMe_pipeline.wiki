@@ -13,7 +13,7 @@ or
 
 | Home  # ${HOMEFOLDER} in the script  
 &nbsp;&nbsp;&nbsp;&nbsp;|-analysis  # OTU tables and representative seqs are eventually moved to here  
-&nbsp;&nbsp;&nbsp;&nbsp;|-data   # sequences  
+&nbsp;&nbsp;&nbsp;&nbsp;|-data     
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-seqs       # fastq.gz files.  Most of the work will occur in this folder  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|- *.R1.fastq.gz  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|- *.R2.fastq.gz  
