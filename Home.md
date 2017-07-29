@@ -1,6 +1,13 @@
 Welcome to the ECEC_MBC_DAMe_pipeline wiki!
 
-The shell script assumes that the files are organised as follows
+The shell script assumes that the files are organised as follows:
+
+Home
+Home/analysis
+Home/data
+Home/data/seqs
+Home/data/seqs/fastq.gz
+Home/scripts
 
 | Home  # ${HOMEFOLDER} in the script  
 &nbsp;&nbsp;&nbsp;&nbsp;|-analysis  # OTU tables and representative seqs are eventually moved to here  
