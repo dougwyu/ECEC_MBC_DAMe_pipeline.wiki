@@ -9,6 +9,8 @@ Home/data/seqs
 Home/data/seqs/fastq.gz  
 Home/scripts  
 
+or 
+
 | Home  # ${HOMEFOLDER} in the script  
 &nbsp;&nbsp;&nbsp;&nbsp;|-analysis  # OTU tables and representative seqs are eventually moved to here  
 &nbsp;&nbsp;&nbsp;&nbsp;|-data   # sequences  
