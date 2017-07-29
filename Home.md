@@ -1,7 +1,7 @@
 Welcome to the ECEC_MBC_DAMe_pipeline wiki!
 
 The shell script assumes that the files are organised as follows
-`
+
 | Home  # ${HOMEFOLDER} in the script  
 &nbsp;&nbsp;|-analysis  # OTU tables and representative seqs are eventually moved to here  
 &nbsp;&nbsp;|-data   # sequences  
@@ -13,4 +13,4 @@ The shell script assumes that the files are organised as follows
 &nbsp;&nbsp;&nbsp;&nbsp;|- *.R2.fastq.gz  
 &nbsp;&nbsp;&nbsp;&nbsp;|- ....  
 &nbsp;&nbsp;|-scripts   # location of the scripts  
-`
+
