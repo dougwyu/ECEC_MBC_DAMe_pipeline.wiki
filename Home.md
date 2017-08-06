@@ -1,16 +1,11 @@
-The shell script assumes that the files are organised as follows and that the experiment has been carried out following the DAMe protocol in Zepeda-Mendoza et al. (2016, BMC Research Notes)
+The shell script assumes that the experiment been carried out following the DAMe protocol in Zepeda-Mendoza et al. (2016, BMC Research Notes) and that the files are organised into three subfolders (analysis/, data/, and scripts) with the fastq.gz sequence files kept in a subsubfolder (data/seqs/).  
 
 Home  
-Home/analysis/  
-Home/data/  
+Home/analysis/   
 Home/data/seqs/  
-Home/data/Primers.txt  
-Home/data/PSinfo.txt # one for each PCR set  
-Home/data/Tags.txt  
-Home/data/seqs/fastq.gz  
 Home/scripts/  
 
-or 
+or in detail:  
 
 | Home  # ${HOMEFOLDER} in the script  
 &nbsp;&nbsp;&nbsp;&nbsp;|-analysis  # OTU tables and representative seqs are eventually moved to here  
