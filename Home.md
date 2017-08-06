@@ -1,4 +1,4 @@
-The shell script assumes that the experiment been carried out following the DAMe protocol in Zepeda-Mendoza et al. (2016, BMC Research Notes) and that the files are organised into three subfolders (analysis/, data/, and scripts) with the fastq.gz sequence files kept in a subsubfolder (data/seqs/).  
+The shell script assumes that the experiment been carried out following the DAMe protocol in Zepeda-Mendoza et al. (2016, BMC Research Notes) and that the files are organised into three subfolders (analysis/, data/, & scripts/) with the fastq.gz sequence files kept in a subsubfolder (data/seqs/).  
 
 Home  
 Home/analysis/   
