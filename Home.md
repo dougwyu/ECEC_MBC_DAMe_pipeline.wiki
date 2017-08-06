@@ -1,5 +1,3 @@
-Welcome to the ECEC_MBC_DAMe_pipeline wiki!
-
 The shell script assumes that the files are organised as follows and that the experiment has been carried out following the DAMe protocol in Zepeda-Mendoza et al. (2016, BMC Research Notes)
 
 Home  
